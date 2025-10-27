@@ -1,0 +1,611 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\ConvenienceStore.GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.dal\\models\\conveniencestoredbentities.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\models\\conveniencestoredbentities.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|d:\\c#\\conveniencestore.gui\\conveniencestore.dal\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmsale.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmsale.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|d:\\c#\\conveniencestore.gui\\conveniencestore.gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmaddemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmaddemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmreportdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmreportdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmreportdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmreportdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frminvoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frminvoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frminvoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frminvoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmaddemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmaddemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmcustomer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmcustomer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frminvoice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frminvoice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.dal\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.gui\\frmreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E713CB-37C6-4893-B8E9-915188FA644A}|ConvenienceStore.GUI\\ConvenienceStore.GUI.csproj|solutionrelative:conveniencestore.gui\\frmreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.dal\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.dal\\invoicedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\invoicedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84C2851-C3C0-404E-98E4-8A61FA9CA9F0}|ConvenienceStore.BUS\\ConvenienceStore.BUS.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.bus\\appevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84C2851-C3C0-404E-98E4-8A61FA9CA9F0}|ConvenienceStore.BUS\\ConvenienceStore.BUS.csproj|solutionrelative:conveniencestore.bus\\appevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|D:\\C#\\ConvenienceStore.GUI\\conveniencestore.dal\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E71B5B-A869-4F84-A85A-036DF15D69BF}|ConvenienceStore.DAL\\ConvenienceStore.DAL.csproj|solutionrelative:conveniencestore.dal\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 349,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmProduct.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmProduct.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmProduct.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmProduct.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:10:49.141Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\Models\\Customer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Customer.cs",
+              "RelativeToolTip": "ConvenienceStore.DAL\\Models\\Customer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T05:41:37.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmMain.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmMain.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:23:18.829Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmSale.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmSale.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.cs [Design]*",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmSale.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:29:00.498Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmSale.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmSale.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.cs*",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmSale.cs*",
+              "ViewState": "AgIAAEkBAAAAAAAAAAAAAE4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:15:33.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConvenienceStoreDBEntities.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\ConvenienceStoreDBEntities.edmx",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\Models\\ConvenienceStoreDBEntities.edmx",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\ConvenienceStoreDBEntities.edmx [Diagram1]",
+              "RelativeToolTip": "ConvenienceStore.DAL\\Models\\ConvenienceStoreDBEntities.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-22T04:49:34.827Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmSale.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.Designer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmSale.Designer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmSale.Designer.cs*",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmSale.Designer.cs*",
+              "ViewState": "AgIAAFcBAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:40:56.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmLogin.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmLogin.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmLogin.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:54:20.546Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmLogin.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmLogin.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmLogin.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmLogin.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAArwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:49:03.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmMain.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmMain.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmMain.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAD4v08AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:25:31.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmInvoice.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmInvoice.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmInvoice.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:10:18.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmEmployee.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmEmployee.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmEmployee.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmEmployee.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:36:28.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmCategory.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCategory.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmCategory.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCategory.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmCategory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:50:02.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmAddEmployee.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmAddEmployee.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmAddEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:09:07.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmProduct.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmProduct.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmProduct.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmProduct.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmProduct.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAWwLgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:42:04.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmReport.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmReport.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:50:12.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmInvoiceDetail.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoiceDetail.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmInvoiceDetail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:49:52.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmReportDetail.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReportDetail.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmReportDetail.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReportDetail.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmReportDetail.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAMwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:55:44.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmReportDetail.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReportDetail.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmReportDetail.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReportDetail.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmReportDetail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:55:08.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmReport.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmReport.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmReport.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAIAwwMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:48:17.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmInvoiceDetail.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmInvoiceDetail.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAMwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:52:39.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmInvoice.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmInvoice.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmInvoice.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAMwE8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:38:10.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmAddEmployee.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmAddEmployee.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAIAwwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:10:52.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmEmployee.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmEmployee.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmEmployee.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmEmployee.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmEmployee.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAWwMkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:43:12.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmCustomer.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmCustomer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.cs [Design]",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:23:41.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmCategory.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCategory.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmCategory.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCategory.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmCategory.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAIAwwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:53:08.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmCustomer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmCustomer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmCustomer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAawBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:41:31.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmCustomer.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.Designer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmCustomer.Designer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmCustomer.Designer.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmCustomer.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAewBEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:21:28.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\Program.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\Program.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\Program.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:16:23.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frmInvoice.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.Designer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmInvoice.Designer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmInvoice.Designer.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmInvoice.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T06:15:31.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\Models\\Employee.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Employee.cs",
+              "RelativeToolTip": "ConvenienceStore.DAL\\Models\\Employee.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:42:50.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "frmReport.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.Designer.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.GUI\\frmReport.Designer.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.GUI\\frmReport.Designer.cs",
+              "RelativeToolTip": "ConvenienceStore.GUI\\frmReport.Designer.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwH4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:51:03.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "InvoiceDAL.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\InvoiceDAL.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\InvoiceDAL.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\InvoiceDAL.cs",
+              "RelativeToolTip": "ConvenienceStore.DAL\\InvoiceDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:27:01.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\Models\\Invoice.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Invoice.cs",
+              "RelativeToolTip": "ConvenienceStore.DAL\\Models\\Invoice.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:27:11.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppEvents.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.BUS\\AppEvents.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.BUS\\AppEvents.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.BUS\\AppEvents.cs",
+              "RelativeToolTip": "ConvenienceStore.BUS\\AppEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:14:15.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ConvenienceStore.DAL\\Models\\Product.cs",
+              "ToolTip": "D:\\C#\\ConvenienceStore.GUI\\ConvenienceStore.DAL\\Models\\Product.cs",
+              "RelativeToolTip": "ConvenienceStore.DAL\\Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:36:13.062Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 16,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

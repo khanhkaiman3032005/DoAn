@@ -1,0 +1,12 @@
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\ConvenienceStore.DTO.dll.config
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\ConvenienceStore.DTO.dll
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\ConvenienceStore.DTO.pdb
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\EntityFramework.dll
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\EntityFramework.xml
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\obj\Debug\ConvenienceStore.DTO.csproj.AssemblyReference.cache
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\obj\Debug\ConvenienceStore.DTO.csproj.CoreCompileInputs.cache
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\obj\Debug\Convenie.04995ABD.Up2Date
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\obj\Debug\ConvenienceStore.DTO.dll
+D:\C#\ConvenienceStore.GUI\ConvenienceStore.DTO\obj\Debug\ConvenienceStore.DTO.pdb
